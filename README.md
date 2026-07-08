@@ -1,0 +1,2 @@
+# onePageSiteTemp
+Project template
