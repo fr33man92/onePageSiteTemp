@@ -1,0 +1,136 @@
+/* =========================================================================
+   MEDIA.CSS — адаптация под планшет и десктоп
+   Mobile First: базовые стили уже описаны в style.css.
+   Здесь только то, что МЕНЯЕТСЯ на более широких экранах.
+
+   Брейкпоинты:
+     --bp-tablet:  768px
+     --bp-desktop: 1024px
+   ========================================================================= */
+
+/* ============================= ПЛАНШЕТ (>= 768px) ============================= */
+@media (min-width: 48rem) {
+
+  .section {
+    padding-block: var(--space-4xl);
+  }
+
+  .characteristics__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .product-slider__viewport {
+    aspect-ratio: 16 / 9;
+  }
+
+  .hero__actions {
+    flex-direction: row;
+  }
+
+  .rating {
+    padding-left: var(--space-md);
+    border-left: 1px solid var(--color-border);
+  }
+}
+
+/* ============================= ДЕСКТОП (>= 1024px) ============================= */
+@media (min-width: 64rem) {
+
+  .header__cta {
+    padding-inline: var(--space-xl);
+  }
+
+  .hero {
+    padding-block: var(--space-3xl) var(--space-3xl);
+  }
+
+  .hero__title {
+    max-width: 22ch;
+  }
+
+  .product-slider__viewport {
+    aspect-ratio: 21 / 9;
+  }
+
+  .characteristics__list {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 940px;
+    margin-inline: auto;
+  }
+
+  .gallery__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-md);
+  }
+
+  /* ---------- Отзывы: сводка слева, список справа ---------- */
+  .reviews__layout {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: var(--space-2xl);
+  }
+
+  .reviews__summary {
+    flex: 0 0 280px;
+    position: sticky;
+    top: calc(var(--header-height) + var(--space-xl));
+  }
+
+  .reviews__toggle {
+    display: none;
+  }
+
+  .reviews__list {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr);
+    flex: 1;
+  }
+
+  /* ---------- Доставка/Оплата: карточки в ряд, всегда раскрыты ---------- */
+  .info-blocks .accordion {
+    flex-direction: row;
+  }
+
+  .info-blocks .accordion__item {
+    flex: 1;
+  }
+
+  .info-blocks .accordion__trigger {
+    cursor: default;
+    pointer-events: none;
+  }
+
+  .info-blocks .accordion__icon {
+    display: none;
+  }
+
+  .info-blocks .accordion__content {
+    grid-template-rows: 1fr !important;
+    opacity: 1 !important;
+    padding-top: var(--space-sm);
+  }
+
+  .faq .accordion {
+    max-width: 780px;
+    margin-inline: auto;
+  }
+
+  .order-form__submit {
+    width: auto;
+    padding-inline: var(--space-2xl);
+    align-self: center;
+  }
+
+  .footer__container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .footer__col {
+    flex: 1;
+  }
+}

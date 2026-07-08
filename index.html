@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- =================================================================
+       SEO META
+       Замінюйте title/description/keywords під конкретний товар.
+       ================================================================= -->
+  <title>Розумний годинник, який завжди на крок попереду | Назва магазину</title>
+  <meta name="description" content="Розумний годинник для активного щоденного життя: тиждень без підзарядки, стильний вигляд і турбота про здоров'я. Доставка по всій Україні.">
+  <meta name="keywords" content="розумний годинник, купити смарт-годинник, годинник з доставкою, назва магазину">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://example.com/">
+
+  <!-- Open Graph (для соцмереж і месенджерів) -->
+  <meta property="og:type" content="product">
+  <meta property="og:title" content="Розумний годинник, який завжди на крок попереду">
+  <meta property="og:description" content="Тиждень без підзарядки, стильний вигляд і турбота про здоров'я — щодня.">
+  <meta property="og:image" content="images/placeholders/og-image.svg">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:locale" content="uk_UA">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Preconnect до Google Fonts для ускорения загрузки шрифтов -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Inter — текст, Fraunces — крупні заголовки (премиальна серифна пара) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+
+  <!-- Preload ключевого изображения Hero для быстрого LCP -->
+  <link rel="preload" as="image" href="images/hero/hero-placeholder.svg">
+
+  <!-- =================================================================
+       CSS
+       Порядок подключения важен: reset -> variables -> style -> media.
+       ================================================================= -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+
+  <!-- ================= SKIP LINK (доступность) ================= -->
+  <a class="skip-link" href="#main">Перейти до основного контенту</a>
+
+  <!-- =================================================================
+       ICON SPRITE (инлайн в HTML)
+       ВАЖНО: спрайт подключён именно инлайном в body, а не отдельным файлом
+       через <use href="файл.svg#id">. При открытии сайта напрямую с диска
+       (file://), а не через сервер, браузеры блокируют подгрузку внешнего
+       SVG по соображениям безопасности — иконки не отображались бы.
+       Инлайн-спрайт работает всегда, независимо от способа запуска сайта.
+       Символы переиспользуются через <use href="#icon-name">.
+       ================================================================= -->
+  <svg style="display:none" aria-hidden="true">
+    <symbol id="icon-cart" viewBox="0 0 24 24" fill="none">
+      <path d="M3 4h2l2.4 12.2a2 2 0 0 0 2 1.6h7.2a2 2 0 0 0 2-1.6L20 8H6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="10" cy="21" r="1.4" fill="currentColor"/>
+      <circle cx="17" cy="21" r="1.4" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24">
+      <path d="M12 2.5l2.9 6.4 7 .7-5.3 4.8 1.6 6.9L12 17.8l-6.2 3.5 1.6-6.9L2.1 9.6l7-.7L12 2.5z"/>
+    </symbol>
+    <symbol id="icon-chevron-right" viewBox="0 0 24 24" fill="none">
+      <path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-chevron-down" viewBox="0 0 24 24" fill="none">
+      <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-truck" viewBox="0 0 24 24" fill="none">
+      <path d="M2 6h11v10H2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M13 10h4l4 3v3h-8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="6.5" cy="18" r="1.8" stroke="currentColor" stroke-width="1.8"/>
+      <circle cx="17.5" cy="18" r="1.8" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+    <symbol id="icon-card" viewBox="0 0 24 24" fill="none">
+      <rect x="2" y="5" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M2 9.5h20" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+    <symbol id="icon-cube" viewBox="0 0 24 24" fill="none">
+      <path d="M12 2.5l8.5 4.9v9.2L12 21.5l-8.5-4.9V7.4L12 2.5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M3.5 7.4L12 12l8.5-4.6M12 12v9.5" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-strap" viewBox="0 0 24 24" fill="none">
+      <path d="M8 3h8v6H8zM8 15h8v6H8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M8 9h8v6H8z" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+    <symbol id="icon-display" viewBox="0 0 24 24" fill="none">
+      <rect x="4" y="3" width="16" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M9 21h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-battery" viewBox="0 0 24 24" fill="none">
+      <rect x="2" y="7" width="17" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M21 10v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-drop" viewBox="0 0 24 24" fill="none">
+      <path d="M12 2.5s6.5 7.3 6.5 12A6.5 6.5 0 1 1 5.5 14.5C5.5 9.8 12 2.5 12 2.5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-devices" viewBox="0 0 24 24" fill="none">
+      <rect x="2" y="4" width="14" height="10" rx="1.5" stroke="currentColor" stroke-width="1.8"/>
+      <rect x="17" y="9" width="5" height="9" rx="1.2" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M6 18h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-lock" viewBox="0 0 24 24" fill="none">
+      <rect x="4" y="10" width="16" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M7 10V7a5 5 0 0 1 10 0v3" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+  </svg>
+
+  <!-- ================= HEADER ================= -->
+  <!-- Согласно ТЗ: меню и логотип убраны. Единственный элемент — кнопка
+       "Замовити", ведущая к форме заказа (#order) якорной ссылкой. -->
+  <header class="header" id="header">
+    <div class="container header__container">
+      <a href="#order" class="btn btn--accent btn--sm header__cta">
+        <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-cart"></use></svg>
+        Замовити
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <!-- Копірайт продає ВІДЧУТТЯ/вигоду, а не характеристику моделі:
+         не "Смарт-годинник модель X200", а те, що товар дає людині щодня. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__container">
+
+        <span class="badge" data-reveal>Новинка сезону</span>
+
+        <!-- H1 строго по центру Hero-блока, крупний серифний шрифт -->
+        <h1 id="hero-title" class="hero__title" data-reveal>
+          Годинник, який завжди на крок попереду
+        </h1>
+
+        <p class="hero__subtitle" data-reveal>
+          Заряду вистачає на цілий тиждень, а стиль пасує до будь-якого образу.
+          Це не просто аксесуар — це помічник, який турбується про ваш час і здоров'я щодня.
+        </p>
+
+        <div class="hero__actions" data-reveal>
+          <a href="#order" class="btn btn--accent btn--lg hero__cta">
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-cart"></use></svg>
+            Замовити
+          </a>
+
+          <div class="rating" aria-label="Рейтинг 4.9 з 5, 128 відгуків">
+            <span class="rating__stars" aria-hidden="true">
+              <svg class="icon" width="15" height="15"><use href="#icon-star"></use></svg>
+              <svg class="icon" width="15" height="15"><use href="#icon-star"></use></svg>
+              <svg class="icon" width="15" height="15"><use href="#icon-star"></use></svg>
+              <svg class="icon" width="15" height="15"><use href="#icon-star"></use></svg>
+              <svg class="icon" width="15" height="15"><use href="#icon-star"></use></svg>
+            </span>
+            <span class="rating__value">4.9</span>
+            <span>(128 відгуків)</span>
+          </div>
+        </div>
+
+        <!-- ===== Слайдер изображений товара: на всю ширину блока ===== -->
+        <div class="product-slider" data-slider data-reveal>
+          <div class="product-slider__viewport">
+            <ul class="product-slider__track" data-slider-track>
+              <li class="product-slider__slide">
+                <!-- Замінити на реальне фото товару, рекомендований розмір 1600×900px (.webp) -->
+                <img src="images/hero/hero-placeholder.svg" alt="Розумний годинник, вигляд спереду" width="1600" height="900" fetchpriority="high" data-parallax>
+              </li>
+              <li class="product-slider__slide">
+                <img src="images/hero/hero-placeholder.svg" alt="Годинник на руці, демонстрація дисплея" width="1600" height="900" loading="lazy">
+              </li>
+              <li class="product-slider__slide">
+                <img src="images/hero/hero-placeholder.svg" alt="Годинник, вигляд збоку" width="1600" height="900" loading="lazy">
+              </li>
+            </ul>
+          </div>
+
+          <button class="product-slider__arrow product-slider__arrow--prev" type="button" data-slider-prev aria-label="Попереднє зображення">
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+          </button>
+          <button class="product-slider__arrow product-slider__arrow--next" type="button" data-slider-next aria-label="Наступне зображення">
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+          </button>
+
+          <div class="product-slider__dots" data-slider-dots role="tablist" aria-label="Перемикання зображень"></div>
+        </div>
+
+        <!-- ===== Миниатюры товара: замінити на реальні фото 200×200px ===== -->
+        <ul class="thumb-list" data-slider-thumbs data-reveal>
+          <li class="thumb-list__item is-active" data-slider-goto="0">
+            <img src="images/hero/thumb-1.svg" alt="Мініатюра 1" width="64" height="64" loading="lazy">
+          </li>
+          <li class="thumb-list__item" data-slider-goto="1">
+            <img src="images/hero/thumb-2.svg" alt="Мініатюра 2" width="64" height="64" loading="lazy">
+          </li>
+          <li class="thumb-list__item" data-slider-goto="2">
+            <img src="images/hero/thumb-3.svg" alt="Мініатюра 3" width="64" height="64" loading="lazy">
+          </li>
+          <li class="thumb-list__item" data-slider-goto="0">
+            <img src="images/hero/thumb-4.svg" alt="Мініатюра 4" width="64" height="64" loading="lazy">
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+    <!-- ================= CHARACTERISTICS ================= -->
+    <section class="section characteristics" aria-labelledby="characteristics-title">
+      <div class="container">
+        <span class="section__eyebrow" data-reveal>У деталях</span>
+        <h2 id="characteristics-title" class="section__title" data-reveal>Характеристики</h2>
+
+        <!-- Замінюйте пункти під конкретний товар: назва характеристики + значення -->
+        <ul class="characteristics__list" data-reveal-group>
+          <li class="characteristics__item" data-reveal>
+            <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-cube"></use></svg>
+            <span class="characteristics__name">Матеріал корпусу</span>
+            <span class="characteristics__value">Алюмінієвий сплав</span>
+          </li>
+          <li class="characteristics__item" data-reveal>
+            <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-strap"></use></svg>
+            <span class="characteristics__name">Матеріал ремінця</span>
+            <span class="characteristics__value">Силікон</span>
+          </li>
+          <li class="characteristics__item" data-reveal>
+            <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-display"></use></svg>
+            <span class="characteristics__name">Дисплей</span>
+            <span class="characteristics__value">1.69" AMOLED</span>
+          </li>
+          <li class="characteristics__item" data-reveal>
+            <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-cube"></use></svg>
+            <span class="characteristics__name">Роздільна здатність</span>
+            <span class="characteristics__value">240 × 280 px</span>
+          </li>
+          <li class="characteristics__item" data-reveal>
+            <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-battery"></use></svg>
+            <span class="characteristics__name">Батарея</span>
+            <span class="characteristics__value">260 mAh</span>
+          </li>
+          <li class="characteristics__item" data-reveal>
+            <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-clock"></use></svg>
+            <span class="characteristics__name">Час роботи</span>
+            <span class="characteristics__value">До 7 днів</span>
+          </li>
+          <li class="characteristics__item" data-reveal>
+            <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-drop"></use></svg>
+            <span class="characteristics__name">Водозахист</span>
+            <span class="characteristics__value">IP68</span>
+          </li>
+          <li class="characteristics__item" data-reveal>
+            <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-devices"></use></svg>
+            <span class="characteristics__name">Сумісність</span>
+            <span class="characteristics__value">iOS 10.0+ / Android 6.0+</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+    <section class="section gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <span class="section__eyebrow" data-reveal>Ближче до деталей</span>
+        <h2 id="gallery-title" class="section__title" data-reveal>Галерея</h2>
+
+        <!-- Замінюйте зображення під конкретний товар, рекомендований розмір 800×800px (.webp) -->
+        <div class="gallery__grid" data-reveal-group>
+          <figure class="gallery__item" data-reveal>
+            <img src="images/gallery/gallery-1.svg" alt="Товар, деталь 1" width="800" height="800" loading="lazy">
+          </figure>
+          <figure class="gallery__item" data-reveal>
+            <img src="images/gallery/gallery-2.svg" alt="Товар у використанні" width="800" height="800" loading="lazy">
+          </figure>
+          <figure class="gallery__item" data-reveal>
+            <img src="images/gallery/gallery-3.svg" alt="Товар, деталь 2" width="800" height="800" loading="lazy">
+          </figure>
+          <figure class="gallery__item" data-reveal>
+            <img src="images/gallery/gallery-4.svg" alt="Товар, деталь 3" width="800" height="800" loading="lazy">
+          </figure>
+          <figure class="gallery__item" data-reveal>
+            <img src="images/gallery/gallery-5.svg" alt="Товар в упаковці" width="800" height="800" loading="lazy">
+          </figure>
+          <figure class="gallery__item" data-reveal>
+            <img src="images/gallery/gallery-6.svg" alt="Товар, деталь 4" width="800" height="800" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+    <section class="section reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <span class="section__eyebrow" data-reveal>Що кажуть покупці</span>
+        <h2 id="reviews-title" class="section__title" data-reveal>Відгуки та рейтинг</h2>
+
+        <div class="reviews__layout">
+
+          <!-- Сводка рейтинга -->
+          <div class="reviews__summary" data-reveal>
+            <span class="reviews__score">4.9</span>
+            <span class="rating__stars" aria-hidden="true">
+              <svg class="icon" width="18" height="18"><use href="#icon-star"></use></svg>
+              <svg class="icon" width="18" height="18"><use href="#icon-star"></use></svg>
+              <svg class="icon" width="18" height="18"><use href="#icon-star"></use></svg>
+              <svg class="icon" width="18" height="18"><use href="#icon-star"></use></svg>
+              <svg class="icon" width="18" height="18"><use href="#icon-star"></use></svg>
+            </span>
+            <span class="reviews__total">на основі 128 відгуків</span>
+            <button class="btn btn--outline btn--sm reviews__toggle" type="button" data-reviews-toggle aria-expanded="false">
+              Читати всі відгуки
+            </button>
+          </div>
+
+          <!-- Список отзывов: замінюйте текст, ім'я, аватар і рейтинг під реальні дані -->
+          <ul class="reviews__list" data-reviews-list data-reveal-group>
+            <li class="review-card" data-reveal>
+              <img class="review-card__avatar" src="images/reviews/avatar-1.svg" alt="" width="44" height="44" loading="lazy">
+              <div class="review-card__body">
+                <div class="review-card__head">
+                  <p class="review-card__name">Олександр</p>
+                  <span class="review-card__stars rating__stars" aria-hidden="true">
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                  </span>
+                </div>
+                <p class="review-card__date">5 днів тому</p>
+                <p class="review-card__text">Чудовий годинник! Батарея тримає довго, дизайн супер. Рекомендую.</p>
+              </div>
+            </li>
+            <li class="review-card" data-reveal>
+              <img class="review-card__avatar" src="images/reviews/avatar-2.svg" alt="" width="44" height="44" loading="lazy">
+              <div class="review-card__body">
+                <div class="review-card__head">
+                  <p class="review-card__name">Марія</p>
+                  <span class="review-card__stars rating__stars" aria-hidden="true">
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                  </span>
+                </div>
+                <p class="review-card__date">1 тиждень тому</p>
+                <p class="review-card__text">Дуже стильний та зручний. Усі функції працюють бездоганно.</p>
+              </div>
+            </li>
+            <li class="review-card" data-reveal>
+              <img class="review-card__avatar" src="images/reviews/avatar-3.svg" alt="" width="44" height="44" loading="lazy">
+              <div class="review-card__body">
+                <div class="review-card__head">
+                  <p class="review-card__name">Ігор</p>
+                  <span class="review-card__stars rating__stars" aria-hidden="true">
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                  </span>
+                </div>
+                <p class="review-card__date">2 тижні тому</p>
+                <p class="review-card__text">Якість на висоті. Легко підключається до телефону.</p>
+              </div>
+            </li>
+            <li class="review-card" data-reveal>
+              <img class="review-card__avatar" src="images/reviews/avatar-4.svg" alt="" width="44" height="44" loading="lazy">
+              <div class="review-card__body">
+                <div class="review-card__head">
+                  <p class="review-card__name">Наталія</p>
+                  <span class="review-card__stars rating__stars" aria-hidden="true">
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                  </span>
+                </div>
+                <p class="review-card__date">2 тижні тому</p>
+                <p class="review-card__text">Доставка швидка, упаковка надійна. Годинник перевершив очікування!</p>
+              </div>
+            </li>
+            <li class="review-card" data-reveal>
+              <img class="review-card__avatar" src="images/reviews/avatar-5.svg" alt="" width="44" height="44" loading="lazy">
+              <div class="review-card__body">
+                <div class="review-card__head">
+                  <p class="review-card__name">Дмитро</p>
+                  <span class="review-card__stars rating__stars" aria-hidden="true">
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                  </span>
+                </div>
+                <p class="review-card__date">3 тижні тому</p>
+                <p class="review-card__text">Відмінний вибір за свої гроші. Дуже задоволений покупкою.</p>
+              </div>
+            </li>
+            <li class="review-card" data-reveal>
+              <img class="review-card__avatar" src="images/reviews/avatar-6.svg" alt="" width="44" height="44" loading="lazy">
+              <div class="review-card__body">
+                <div class="review-card__head">
+                  <p class="review-card__name">Світлана</p>
+                  <span class="review-card__stars rating__stars" aria-hidden="true">
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                    <svg class="icon" width="13" height="13"><use href="#icon-star"></use></svg>
+                  </span>
+                </div>
+                <p class="review-card__date">3 тижні тому</p>
+                <p class="review-card__text">Все сподобалось! Дякую за якісний сервіс.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DELIVERY & PAYMENT ================= -->
+    <section class="section info-blocks" aria-labelledby="info-blocks-title">
+      <div class="container">
+        <h2 id="info-blocks-title" class="visually-hidden">Доставка і оплата</h2>
+
+        <!-- На десктопі відображаються як завжди розкриті картки з іконками,
+             на мобільному — як акордеон (див. media.css + js/faq.js) -->
+        <div class="accordion" data-accordion data-reveal-group>
+
+          <article class="accordion__item info-block" data-reveal>
+            <button class="accordion__trigger info-block__trigger" type="button" aria-expanded="false">
+              <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-truck"></use></svg>
+              <span class="info-block__title">Доставка</span>
+              <svg class="icon accordion__icon" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+            </button>
+            <div class="accordion__content info-block__content">
+              <p>Доставка по всій Україні протягом 1–3 днів. Відправляємо Новою Поштою.</p>
+            </div>
+          </article>
+
+          <article class="accordion__item info-block" data-reveal>
+            <button class="accordion__trigger info-block__trigger" type="button" aria-expanded="false">
+              <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-card"></use></svg>
+              <span class="info-block__title">Оплата</span>
+              <svg class="icon accordion__icon" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+            </button>
+            <div class="accordion__content info-block__content">
+              <p>Оплата при отриманні (накладений платіж) або онлайн карткою.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section faq" aria-labelledby="faq-title">
+      <div class="container">
+        <span class="section__eyebrow" data-reveal>Залишились питання?</span>
+        <h2 id="faq-title" class="section__title" data-reveal>Питання і відповіді</h2>
+
+        <!-- Кожен пункт легко доповнити/замінити під новий товар -->
+        <div class="accordion" data-accordion data-reveal-group>
+
+          <article class="accordion__item faq__item" data-reveal>
+            <button class="accordion__trigger faq__trigger" type="button" aria-expanded="false">
+              <span>Скільки тримає батарея?</span>
+              <svg class="icon accordion__icon" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+            </button>
+            <div class="accordion__content faq__content">
+              <p>Годинник працює до 7 днів на одному заряді при звичайному використанні.</p>
+            </div>
+          </article>
+
+          <article class="accordion__item faq__item" data-reveal>
+            <button class="accordion__trigger faq__trigger" type="button" aria-expanded="false">
+              <span>Чи сумісний годинник з моїм телефоном?</span>
+              <svg class="icon accordion__icon" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+            </button>
+            <div class="accordion__content faq__content">
+              <p>Так, годинник сумісний з iOS 10.0+ та Android 6.0+.</p>
+            </div>
+          </article>
+
+          <article class="accordion__item faq__item" data-reveal>
+            <button class="accordion__trigger faq__trigger" type="button" aria-expanded="false">
+              <span>Чи можна плавати з годинником?</span>
+              <svg class="icon accordion__icon" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+            </button>
+            <div class="accordion__content faq__content">
+              <p>Так, годинник має водозахист IP68, його можна використовувати під час плавання.</p>
+            </div>
+          </article>
+
+          <article class="accordion__item faq__item" data-reveal>
+            <button class="accordion__trigger faq__trigger" type="button" aria-expanded="false">
+              <span>Яка гарантія на товар?</span>
+              <svg class="icon accordion__icon" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+            </button>
+            <div class="accordion__content faq__content">
+              <p>Гарантія 12 місяців на всі функції та роботу пристрою.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ORDER FORM ================= -->
+    <!-- Єдина форма замовлення на сторінці. Обидві кнопки "Замовити"
+         (в header і в Hero) ведуть саме сюди якорем #order. -->
+    <section class="section order" id="order" aria-labelledby="order-title">
+      <div class="container order__container">
+        <span class="section__eyebrow" data-reveal>Останній крок</span>
+        <h2 id="order-title" class="section__title" data-reveal>Оформлення замовлення</h2>
+
+        <form class="order-form" action="php/send.php" method="POST" novalidate data-reveal>
+
+          <div class="order-form__field">
+            <label class="order-form__label" for="phone">Телефон</label>
+            <input
+              class="order-form__input"
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+380 (___) ___ __ __"
+              pattern="^\+?[0-9\s\(\)\-]{10,17}$"
+              autocomplete="tel"
+              required
+            >
+          </div>
+
+          <!-- Прихована назва товару: підставляється автоматично, зручно при використанні шаблону для різних товарів -->
+          <input type="hidden" name="product" value="Розумний годинник">
+
+          <button class="btn btn--accent btn--lg order-form__submit" type="submit">
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-cart"></use></svg>
+            Замовити
+          </button>
+
+          <p class="order-form__note">
+            <svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-lock"></use></svg>
+            Ми не передаємо ваші дані третім особам
+          </p>
+
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =================================================================
+       JAVASCRIPT
+       Подключается в конце body для ускорения рендера страницы.
+       ================================================================= -->
+  <script src="js/slider.js" defer></script>
+  <script src="js/faq.js" defer></script>
+  <script src="js/reveal.js" defer></script>
+  <script src="js/main.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Мініатюра 4 (200×200)">
+  <defs>
+    <linearGradient id="gthumb4svg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbfbfa"/>
+      <stop offset="100%" stop-color="#f0f1ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#gthumb4svg)"/>
+  <rect x="1" y="1" width="198" height="198" fill="none" stroke="#e2e4e1" stroke-width="1" stroke-dasharray="6 6"/>
+  <g fill="none" stroke="#c7cbc7" stroke-width="1.6">
+    <path transform="translate(80, 84)" d="M4 6h6l2-3h8l2 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/>
+    <circle cx="100" cy="102" r="4.5"/>
+  </g>
+  <text x="50%" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#9aa09a">Мініатюра 4 (200×200)</text>
+</svg>

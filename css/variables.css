@@ -1,0 +1,94 @@
+/* =========================================================================
+   VARIABLES / DESIGN TOKENS
+   Единая точка настройки внешнего вида шаблона.
+   Меняя значения здесь, можно перекрасить и адаптировать весь сайт
+   под новый товар без правок в остальных CSS-файлах.
+   ========================================================================= */
+
+:root {
+  /* ---------- Цвета: фон ---------- */
+  --color-bg: #ffffff;
+  --color-bg-soft: #fafaf9;      /* едва заметный оттенок для чередования секций */
+  --color-surface: #ffffff;
+  --color-border: #eaeae7;
+  --color-border-strong: #dcdcd8;
+
+  /* ---------- Цвета: текст ---------- */
+  --color-text: #16181a;
+  --color-text-muted: #6d716f;
+  --color-text-subtle: #a3a7a4;
+
+  /* ---------- Цвета: акцент ---------- */
+  --color-accent: #1f6d3d;
+  --color-accent-hover: #185830;
+  --color-accent-soft: #eef5f0;
+
+  /* ---------- Цвета: рейтинг / статусы ---------- */
+  --color-star: #1f6d3d;
+  --color-badge-bg: #f2f4f2;
+  --color-badge-text: #3d443f;
+
+  /* ---------- Типографика ---------- */
+  /* Display — премиальный серифный шрифт для заголовков.
+     Body — нейтральный гротеск для основного текста. */
+  --font-display: 'Fraunces', 'Georgia', serif;
+  --font-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* H1 значительно крупнее и заметнее — премиальный, уверенный масштаб */
+  --fs-h1: clamp(2.75rem, 2rem + 4.2vw, 5.25rem);
+  --fs-h2: clamp(1.75rem, 1.4rem + 1.6vw, 2.75rem);
+  --fs-h3: clamp(1.1rem, 1rem + 0.4vw, 1.35rem);
+  --fs-body: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --fs-lead: clamp(1.1rem, 1rem + 0.4vw, 1.3rem);
+  --fs-small: 0.875rem;
+  --fs-eyebrow: 0.8rem;
+
+  --lh-heading: 1.08;
+  --lh-body: 1.65;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  --ls-eyebrow: 0.12em;
+
+  /* ---------- Отступы (spacing scale) ---------- */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.25rem;
+  --space-2xl: 3.5rem;
+  --space-3xl: 5.5rem;
+  --space-4xl: 8rem;
+
+  /* ---------- Контейнер ---------- */
+  --container-max: 1240px;
+  --container-padding: clamp(1.25rem, 5vw, 3rem);
+
+  /* ---------- Радиусы ---------- */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* ---------- Тени (мягкие, премиальные — почти незаметные) ---------- */
+  --shadow-sm: 0 2px 8px rgba(22, 24, 26, 0.05);
+  --shadow-md: 0 12px 32px rgba(22, 24, 26, 0.08);
+  --shadow-lg: 0 24px 64px rgba(22, 24, 26, 0.12);
+
+  /* ---------- Переходы ---------- */
+  --ease-premium: cubic-bezier(0.16, 1, 0.3, 1); /* мягкое, "дорогое" затухание */
+  --transition-fast: 0.2s var(--ease-premium);
+  --transition-base: 0.4s var(--ease-premium);
+  --transition-slow: 0.8s var(--ease-premium);
+
+  /* ---------- Z-индексы ---------- */
+  --z-header: 100;
+  --z-modal: 200;
+
+  /* ---------- Высота "липкого" хедера ---------- */
+  --header-height: 76px;
+}
