@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Landing Page Template — універсальний преміальний шаблон для продажу товарів
 
 Адаптивний (Mobile First) шаблон одностраничного сайту для продажу товару.
@@ -125,3 +126,7 @@ project/
 - [ ] Налаштувати `php/send.php` під реальний Telegram Bot API.
 - [ ] Перевірити сайт у Lighthouse (Performance / SEO / Accessibility).
 - [ ] Додати `robots.txt` і `sitemap.xml` під конкретний домен.
+=======
+# onePageSiteTemp
+Project template
+>>>>>>> 48b6d972e5c7bbfabfee51e31b5953974bec94c0
